@@ -21,4 +21,4 @@ https://youtu.be/TNTKXlKmA1Y
 
 But, for no apparent reason, the ‘steering’ motor, while making a straining noise, now doesn’t seem to have the torque to turn the car anymore. Hacking the controller wasn’t ideal in any case, as I wanted to have more control via the Commodore 64. I decided to open the car up, firstly to see if I could address the steering motor issue, but also to replace the motor controller with a l298n dual h-bridge motor controller module and hook up an Arduino to do some testing.
 
-Even directly connecting to the ‘steering’ motor didn’t fix the lack of movement issue. I have ordered a few replacement DC motors as an option to fix the issue. An alternative so to replace the steering mechanism with a servo motor. Here is how the current DC motor controls the steering:
+Even directly connecting to the ‘steering’ motor didn’t fix the lack of movement issue. I have ordered a few replacement DC motors as an option to fix the issue. An alternative is to replace the steering mechanism with a servo motor. Here is how the current DC motor controls the steering:
